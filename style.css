@@ -1,0 +1,724 @@
+/* =====================================
+   RESET
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    color:#222;
+    transition:.3s;
+    min-height:100vh;
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark{
+    background:#111827;
+    color:white;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+.header-content{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header-content h1{
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.header-content button{
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.container{
+    max-width:1500px;
+    margin:auto;
+    padding:20px;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+/* =====================================
+   FORM PANEL
+===================================== */
+
+.form-box{
+    width:35%;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+body.dark .form-box{
+    background:#1f2937;
+}
+
+.form-box h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.form-box h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.form-box label{
+    font-weight:600;
+    display:block;
+    margin-bottom:8px;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select{
+    width:100%;
+    padding:10px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+    background:#374151;
+    color:white;
+    border:1px solid #555;
+}
+
+.form-box textarea{
+    min-height:80px;
+    resize:vertical;
+}
+
+.form-box input:focus,
+.form-box textarea:focus,
+.form-box select:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.buttons{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:15px;
+}
+
+.buttons button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buttons button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 4px 12px rgba(37,99,235,.3);
+}
+
+/* =====================================
+   TEMPLATE GALLERY
+===================================== */
+
+.template-gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin-top:10px;
+}
+
+.template-card{
+    height:80px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+    background:white;
+}
+
+.template-card:hover{
+    border-color:#2563eb;
+    transform:scale(1.03);
+}
+
+body.dark .template-card{
+    background:#374151;
+    color:white;
+}
+
+/* =====================================
+   RESUME CONTAINER
+===================================== */
+
+.resume-box{
+    width:65%;
+    background:white;
+    min-height:1000px;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+body.dark .resume-box{
+    background:#1f2937;
+    color:white;
+}
+
+.resume-box h1{
+    margin-bottom:10px;
+}
+
+.resume-box h2{
+    margin-top:18px;
+    margin-bottom:8px;
+}
+
+.resume-box p{
+    line-height:1.7;
+}
+
+/* =====================================
+   COMMON PROFILE IMAGE
+===================================== */
+
+.profile-photo{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:50%;
+}
+/* =====================================
+   CLASSIC TEMPLATE
+===================================== */
+
+.classic-template{
+    padding:20px;
+}
+
+.classic-template h1{
+    color:#2563eb;
+    font-size:36px;
+}
+
+.classic-template h2{
+    color:#2563eb;
+    border-bottom:2px solid #2563eb;
+    padding-bottom:5px;
+}
+
+.classic-template p{
+    margin-top:8px;
+}
+
+/* =====================================
+   SIDEBAR TEMPLATE
+===================================== */
+
+.sidebar-template{
+    display:grid;
+    grid-template-columns:30% 70%;
+    min-height:900px;
+}
+
+.sidebar-template .left{
+    background:#2563eb;
+    color:white;
+    padding:25px;
+}
+
+.sidebar-template .left img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+    margin-bottom:20px;
+    border:4px solid white;
+}
+
+.sidebar-template .left h3{
+    margin-top:20px;
+    margin-bottom:10px;
+    border-bottom:1px solid rgba(255,255,255,.4);
+    padding-bottom:5px;
+}
+
+.sidebar-template .left p{
+    line-height:1.7;
+}
+
+.sidebar-template .right{
+    padding:30px;
+}
+
+.sidebar-template .right h1{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.sidebar-template .right h2{
+    color:#2563eb;
+    border-bottom:2px solid #2563eb;
+    padding-bottom:5px;
+}
+
+/* =====================================
+   ATS TEMPLATE
+===================================== */
+
+.ats-template{
+    font-family:Arial, sans-serif;
+    color:black;
+    background:white;
+}
+
+.ats-template h1{
+    text-align:center;
+    font-size:34px;
+}
+
+.ats-template h2{
+    border-bottom:1px solid black;
+    color:black;
+    padding-bottom:4px;
+}
+
+.ats-template p{
+    margin-top:6px;
+}
+
+.ats-template hr{
+    margin:15px 0;
+}
+
+/* =====================================
+   EXECUTIVE TEMPLATE
+===================================== */
+
+.executive-template{
+    padding:20px;
+}
+
+.executive-header{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin-bottom:25px;
+}
+
+.executive-header img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #1e3a8a;
+}
+
+.executive-header h1{
+    color:#1e3a8a;
+    font-size:40px;
+}
+
+.executive-template h2{
+    color:#1e3a8a;
+    border-left:6px solid #1e3a8a;
+    padding-left:10px;
+}
+
+.executive-template section{
+    margin-bottom:15px;
+}
+
+/* =====================================
+   DEVELOPER TEMPLATE
+===================================== */
+
+.developer-template{
+    background:#111827;
+    color:white;
+    min-height:900px;
+    padding:30px;
+    border-radius:10px;
+}
+
+.developer-template h1{
+    text-align:center;
+    font-size:42px;
+    color:#60a5fa;
+}
+
+.developer-banner{
+    margin:20px 0;
+    background:#2563eb;
+    padding:12px;
+    text-align:center;
+    border-radius:8px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.developer-template h2{
+    color:#60a5fa;
+    border-bottom:2px solid #60a5fa;
+    padding-bottom:5px;
+}
+
+.developer-template p{
+    color:#e5e7eb;
+}
+
+/* =====================================
+   SKILL TAGS
+===================================== */
+
+.skill-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:10px;
+}
+
+.skill-tags span{
+    background:#2563eb;
+    color:white;
+    padding:7px 12px;
+    border-radius:20px;
+    font-size:13px;
+}
+/* =====================================
+   SECTION STYLING
+===================================== */
+
+.resume-box section{
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+.resume-box ul{
+    padding-left:20px;
+}
+
+.resume-box li{
+    margin-bottom:6px;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.resume-box{
+    animation:fadeIn .4s ease;
+}
+
+.template-card{
+    animation:fadeIn .4s ease;
+}
+
+/* =====================================
+   HOVER EFFECTS
+===================================== */
+
+.resume-box section:hover{
+    transition:.3s;
+}
+
+.classic-template section:hover{
+    background:#f8fafc;
+}
+
+.executive-template section:hover{
+    background:#f8fafc;
+}
+
+.sidebar-template .right section:hover{
+    background:#f8fafc;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media(max-width:1000px){
+
+.container{
+    flex-direction:column;
+}
+
+.form-box,
+.resume-box{
+    width:100%;
+}
+
+.sidebar-template{
+    grid-template-columns:1fr;
+}
+
+.sidebar-template .left{
+    text-align:center;
+}
+
+.executive-header{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media(max-width:768px){
+
+.header-content{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+.header-content h1{
+    font-size:26px;
+}
+
+.buttons{
+    grid-template-columns:1fr;
+}
+
+.template-gallery{
+    grid-template-columns:1fr 1fr;
+}
+
+.resume-box{
+    padding:20px;
+}
+
+.classic-template h1,
+.executive-header h1,
+.developer-template h1{
+    font-size:28px;
+}
+
+.sidebar-template .left img,
+.executive-header img{
+    width:110px;
+    height:110px;
+}
+
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media(max-width:480px){
+
+header{
+    padding:18px;
+}
+
+.header-content h1{
+    font-size:22px;
+}
+
+.form-box{
+    padding:15px;
+}
+
+.resume-box{
+    padding:15px;
+}
+
+.template-gallery{
+    grid-template-columns:1fr;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select{
+    font-size:14px;
+}
+
+.buttons button{
+    width:100%;
+}
+
+.classic-template h1,
+.executive-header h1,
+.developer-template h1{
+    font-size:24px;
+}
+
+.sidebar-template .right{
+    padding:15px;
+}
+
+}
+
+/* =====================================
+   DARK MODE TEMPLATE FIXES
+===================================== */
+
+body.dark .classic-template{
+    color:white;
+}
+
+body.dark .classic-template h2{
+    color:#60a5fa;
+    border-color:#60a5fa;
+}
+
+body.dark .sidebar-template .right{
+    background:#1f2937;
+    color:white;
+}
+
+body.dark .sidebar-template .right h1,
+body.dark .sidebar-template .right h2{
+    color:#60a5fa;
+    border-color:#60a5fa;
+}
+
+body.dark .executive-template{
+    color:white;
+}
+
+body.dark .executive-template h2{
+    color:#60a5fa;
+    border-left-color:#60a5fa;
+}
+
+body.dark .ats-template{
+    background:white;
+    color:black;
+}
+
+body.dark .developer-template{
+    background:#0f172a;
+}
+
+/* =====================================
+   PDF / PRINT OPTIMIZATION
+===================================== */
+
+@media print{
+
+header,
+.form-box{
+    display:none;
+}
+
+.container{
+    display:block;
+    padding:0;
+}
+
+.resume-box{
+    width:100%;
+    margin:0;
+    padding:20px;
+    box-shadow:none;
+    border:none;
+}
+
+.sidebar-template{
+    grid-template-columns:30% 70%;
+}
+
+}
+
+/* =====================================
+   CUSTOM SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e5e7eb;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/* =====================================
+   TEMPLATE TRANSITION
+===================================== */
+
+.classic-template,
+.sidebar-template,
+.ats-template,
+.executive-template,
+.developer-template{
+    animation:fadeIn .4s ease;
+}

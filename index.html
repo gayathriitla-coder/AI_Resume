@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-content">
+
+        <div>
+            <h1>
+                <i class="fa-solid fa-file-lines"></i>
+                AI Resume Builder Pro
+            </h1>
+
+            <p>Create professional resumes with multiple layouts</p>
+        </div>
+
+        <button onclick="toggleTheme()">
+            🌙 Dark / Light
+        </button>
+
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="form-box">
+
+        <h2>Resume Information</h2>
+
+        <input type="file"
+               id="photo"
+               accept="image/*">
+
+        <input type="text"
+               id="name"
+               placeholder="Full Name">
+
+        <input type="email"
+               id="email"
+               placeholder="Email Address">
+
+        <input type="text"
+               id="phone"
+               placeholder="Phone Number">
+
+        <input type="text"
+               id="address"
+               placeholder="Address">
+
+        <textarea id="education"
+                  placeholder="Education"></textarea>
+
+        <textarea id="skills"
+                  placeholder="Skills (comma separated)"></textarea>
+
+        <textarea id="experience"
+                  placeholder="Experience"></textarea>
+
+        <textarea id="projects"
+                  placeholder="Projects"></textarea>
+
+        <textarea id="certifications"
+                  placeholder="Certifications"></textarea>
+
+        <textarea id="languages"
+                  placeholder="Languages"></textarea>
+
+        <textarea id="hobbies"
+                  placeholder="Hobbies"></textarea>
+
+        <label>Select Resume Template</label>
+
+        <select id="template">
+
+            <option value="classic">
+                Classic Professional
+            </option>
+
+            <option value="sidebar">
+                Sidebar Resume
+            </option>
+
+            <option value="ats">
+                ATS Friendly
+            </option>
+
+            <option value="executive">
+                Executive Resume
+            </option>
+
+            <option value="developer">
+                Software Developer
+            </option>
+
+        </select>
+
+        <h3>Template Gallery</h3>
+
+        <div class="template-gallery">
+
+            <div class="template-card"
+                 onclick="selectTemplate('classic')">
+                Classic
+            </div>
+
+            <div class="template-card"
+                 onclick="selectTemplate('sidebar')">
+                Sidebar
+            </div>
+
+            <div class="template-card"
+                 onclick="selectTemplate('ats')">
+                ATS
+            </div>
+
+            <div class="template-card"
+                 onclick="selectTemplate('executive')">
+                Executive
+            </div>
+
+            <div class="template-card"
+                 onclick="selectTemplate('developer')">
+                Developer
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="generateResume()">
+                Generate
+            </button>
+
+            <button onclick="downloadPDF()">
+                Download PDF
+            </button>
+
+            <button onclick="saveResume()">
+                Save
+            </button>
+
+            <button onclick="loadResume()">
+                Load
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RESUME PREVIEW -->
+
+    <div id="resumeContainer"
+         class="resume-box">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
